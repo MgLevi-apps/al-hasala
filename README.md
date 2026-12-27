@@ -1,58 +1,67 @@
-<div align="center">
-
-# الحَصَّالة
-
-### تابع فلوسك ومصاريفك والتزاماتك تلقائيًا من رسائل البنك والمحفظة
-
-![Version](https://img.shields.io/badge/version-v2.7-0B7A5C?style=for-the-badge)
-![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Downloads](https://img.shields.io/github/downloads/MgLevi-apps/al-hasala/total?style=for-the-badge&color=0B7A5C&label=downloads)
-
-## ⬇️ تحميل التطبيق
-
-### [📱 تنزيل AlHasala.apk (الإصدار v2.7)](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.7/AlHasala.apk)
-
-[كل الإصدارات](https://github.com/MgLevi-apps/al-hasala/releases)
-
-</div>
-
----
-
 <div dir="rtl">
+
+<p align="center"><img src="banner-1280x640.png" width="100%" alt="الحَصَّالة"></p>
+
+<p align="center"><img src="icon-1024.png" width="120" alt="أيقونة الحصالة"></p>
+
+<h1 align="center">الحَصَّالة 🏺</h1>
+<p align="center"><b>فلوسك تحت السيطرة — بيسجل لوحده من رسايل البنك والمحفظة</b></p>
+
+<p align="center">
+<img src="https://img.shields.io/github/downloads/MgLevi-apps/al-hasala/total?style=for-the-badge&color=0F766E&label=التحميلات" alt="التحميلات">
+<img src="https://img.shields.io/github/v/release/MgLevi-apps/al-hasala?style=for-the-badge&color=0B2A4A&label=أحدث%20إصدار" alt="أحدث إصدار">
+<img src="https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge" alt="أندرويد">
+</p>
+
+<p align="center">
+<a href="https://github.com/MgLevi-apps/al-hasala/releases/download/v2.7/AlHasala.apk"><img src="https://img.shields.io/badge/⬇️_تنزيل_AlHasala.apk_(v2.7)-D9A441?style=for-the-badge" alt="تنزيل"></a>
+</p>
+
+## 📱 صور من التطبيق
+
+<p align="center">
+<img src="screenshots/01-home.png" width="19%">
+<img src="screenshots/02-accounts.png" width="19%">
+<img src="screenshots/03-obligations.png" width="19%">
+<img src="screenshots/04-converter.png" width="19%">
+<img src="screenshots/05-more.png" width="19%">
+</p>
 
 ## ✨ المميزات
 
-- **الحَصَّالة: تابع فلوسك ومصاريفك والتزاماتك** في مكان واحد.
-- **تسجيل تلقائي** من إشعارات البنك والمحفظة، من غير ما تكتب كل عملية بنفسك.
-- متابعة المصاريف والالتزامات عشان تعرف فلوسك بتروح فين.
-- **ويدجت** للشاشة الرئيسية، و**تنبيه ميزانية**، و**تقرير شهري**.
-- **تحديثات إلزامية** عشان توصلك أحدث نسخة دايمًا، و**بلاغ مجهول عن الأخطاء**.
+- 📩 **تسجيل تلقائي** من إشعارات ورسائل البنوك والمحافظ المصرية، وتصنيف تلقائي دخل/مصروف وفئة
+- 🏦 **حسابات متعددة**: بنوك ومحافظ وكريديت كارد بآخر 4 أرقام، والعملية بتتربط بحسابها لوحدها
+- 📅 **تقويم الأقساط** والاشتراكات والفواتير، وشركات التقسيط (valU، حالًا، أمان...) بلوجوهاتها
+- 🎤 **تسجيل بالصوت**: «صرفت 200 أكل» وتتسجل
+- 🎯 أهداف ادخار، جمعيات، ديون وسلف، النقطة، تقسيم المرتب
+- 🥇 **دهب وشهادات وصافي ثروة**، ومحول عملات بأسعار حية وسعر الدهب لحظي
+- 📊 ميزانية لكل فئة، الشهر يبدأ يوم القبض، إقفال شهر وتقرير سنوي
+- 📥 استيراد رسائل شهر كامل مرة واحدة، وتصدير/استيراد Excel
+- 🔐 قفل ببصمة أو PIN وخزنة مستندات
+- 🌙 ثيمات ألوان، عربي/English، جولة تعريفية، ويدجت للشاشة الرئيسية
+- 🔔 تحديثات إلزامية وإعلانات من المطور توصل لكل المستخدمين
 
-## 📱 تطبيقاتنا
+## 🆓 الخطة المجانية والنسخة الكاملة
 
-جرّب كمان **[مِشْكَاة](https://github.com/MgLevi-apps/mg-mishkat)** — تطبيق إسلامي: مواقيت صلاة للوطن العربي، حصن المسلم، قرآن، أذكار، مسبحة.
+كل المميزات مفتوحة في الخطة المجانية بحدود: **10 التزامات** (أقساط + جمعيات + اشتراكات + فواتير + ديون)، **حسابان**، **هدف ادخار واحد**، **3 مستندات**.
+النسخة الكاملة بكود تفعيل بتفتح كل حاجة من غير حدود.
 
-## 👤 عن التطبيق
+## 🔒 الخصوصية
 
-**تطوير: MG**
+بياناتك المالية على موبايلك بس، مبتطلعش بره. الإنترنت بيستخدم فقط لفحص التحديثات، وأسعار العملات والدهب، وإرسال بلاغات الأخطاء المجهولة لو اخترت تبعت. مفيش حسابات ولا تتبع ولا إعلانات.
 
-وجدت خطأ أو عندك اقتراح؟ افتح [Issue](https://github.com/MgLevi-apps/al-hasala/issues).
+## 📥 التثبيت
 
-</div>
+1. نزّل [AlHasala.apk](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.7/AlHasala.apk)
+2. اسمح بالتثبيت من مصدر غير معروف لو طلب
+3. فعّل «قراءة الإشعارات» من «المزيد» عشان التسجيل التلقائي يشتغل
+
+## 🕌 تطبيقاتنا
+
+[**مِشْكَاة**](https://github.com/MgLevi-apps/mg-mishkat) — تطبيق إسلامي: مواقيت صلاة للوطن العربي، حصن المسلم، قرآن، أذكار، مسبحة.
 
 ---
 
-<div align="center">
-
-**الحَصَّالة v2.7** · تطوير: MG
+<p align="center"><b>تطوير: MG</b> · الحَصَّالة v2.7</p>
 
 </div>
-
-
-## 🆕 جديد v2.7
-
-- تسجيل المصروفات بالصوت
-- ميزانية لكل فئة والشهر يبدأ يوم القبض
-- دهب وشهادات وصافي ثروة وعملات متعددة
-- تصدير واستيراد Excel واكتشاف اشتراكات متكررة
-- النقطة وخزنة مستندات ومهام وتذكيرات
