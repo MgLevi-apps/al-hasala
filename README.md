@@ -4,13 +4,13 @@
 
 ### تابع فلوسك ومصاريفك والتزاماتك تلقائيًا من رسائل البنك والمحفظة
 
-![Version](https://img.shields.io/badge/version-v2.0-0B7A5C?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v2.2-0B7A5C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Downloads](https://img.shields.io/github/downloads/MgLevi-apps/al-hasala/total?style=for-the-badge&color=0B7A5C&label=downloads)
 
 ## ⬇️ تحميل التطبيق
 
-### [📱 تنزيل AlHasala.apk (الإصدار v2.0)](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.0/AlHasala.apk)
+### [📱 تنزيل AlHasala.apk (الإصدار v2.2)](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.2/AlHasala.apk)
 
 [كل الإصدارات](https://github.com/MgLevi-apps/al-hasala/releases)
 
@@ -44,6 +44,6 @@
 
 <div align="center">
 
-**الحَصَّالة v2.0** · تطوير: MG
+**الحَصَّالة v2.2** · تطوير: MG
 
 </div>
