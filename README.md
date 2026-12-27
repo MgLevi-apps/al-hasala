@@ -4,13 +4,13 @@
 
 ### تابع فلوسك ومصاريفك والتزاماتك تلقائيًا من رسائل البنك والمحفظة
 
-![Version](https://img.shields.io/badge/version-v2.6-0B7A5C?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v2.7-0B7A5C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Downloads](https://img.shields.io/github/downloads/MgLevi-apps/al-hasala/total?style=for-the-badge&color=0B7A5C&label=downloads)
 
 ## ⬇️ تحميل التطبيق
 
-### [📱 تنزيل AlHasala.apk (الإصدار v2.6)](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.6/AlHasala.apk)
+### [📱 تنزيل AlHasala.apk (الإصدار v2.7)](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.7/AlHasala.apk)
 
 [كل الإصدارات](https://github.com/MgLevi-apps/al-hasala/releases)
 
@@ -44,6 +44,15 @@
 
 <div align="center">
 
-**الحَصَّالة v2.6** · تطوير: MG
+**الحَصَّالة v2.7** · تطوير: MG
 
 </div>
+
+
+## 🆕 جديد v2.7
+
+- تسجيل المصروفات بالصوت
+- ميزانية لكل فئة والشهر يبدأ يوم القبض
+- دهب وشهادات وصافي ثروة وعملات متعددة
+- تصدير واستيراد Excel واكتشاف اشتراكات متكررة
+- النقطة وخزنة مستندات ومهام وتذكيرات
