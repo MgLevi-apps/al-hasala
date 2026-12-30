@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/MgLevi-apps/al-hasala/releases/download/v2.18/AlHasala.apk"><img src="https://img.shields.io/badge/⬇️_تنزيل_AlHasala.apk_(v2.18)-D9A441?style=for-the-badge" alt="تنزيل"></a>
+<a href="https://github.com/MgLevi-apps/al-hasala/releases/download/v2.19/AlHasala.apk"><img src="https://img.shields.io/badge/⬇️_تنزيل_AlHasala.apk_(v2.19)-D9A441?style=for-the-badge" alt="تنزيل"></a>
 </p>
 
 ## 📱 صور من التطبيق
@@ -39,12 +39,13 @@
 - 📥 استيراد رسائل شهر كامل مرة واحدة، وتصدير/استيراد Excel
 - 🔐 قفل ببصمة أو PIN وخزنة مستندات
 - 🌙 فاتح وغامق بس، عربي/English، جولة تعريفية، ويدجت للشاشة الرئيسية
+- 🤖 **مساعد ذكي** يقولك الدنيا ماشية ازاي
 - 🔔 تحديثات إلزامية وإعلانات من المطور توصل لكل المستخدمين
 
 ## 🆓 الخطة المجانية والنسخة الكاملة
 
 كل المميزات مفتوحة في الخطة المجانية بحدود: **10 التزامات** (أقساط + جمعيات + اشتراكات + فواتير + ديون)، **حسابان**، **هدف ادخار واحد**، **3 مستندات**.
-النسخة الكاملة بكود تفعيل بتفتح كل حاجة من غير حدود.
+النسخة الكاملة 99 جنيه في السنة أو 19 شهريًا وتجربة مجانية 7 أيام، وبتفتح كل حاجة من غير حدود.
 
 ## 🔒 الخصوصية
 
@@ -52,7 +53,7 @@
 
 ## 📥 التثبيت
 
-1. نزّل [AlHasala.apk](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.18/AlHasala.apk)
+1. نزّل [AlHasala.apk](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.19/AlHasala.apk)
 2. اسمح بالتثبيت من مصدر غير معروف لو طلب
 3. فعّل «قراءة الإشعارات» من «المزيد» عشان التسجيل التلقائي يشتغل
 
@@ -62,6 +63,6 @@
 
 ---
 
-<p align="center"><b>تطوير: MG</b> · الحَصَّالة v2.18</p>
+<p align="center"><b>تطوير: MG</b> · الحَصَّالة v2.19</p>
 
 </div>
