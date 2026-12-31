@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/MgLevi-apps/al-hasala/releases/download/v2.21/AlHasala.apk"><img src="https://img.shields.io/badge/⬇️_تنزيل_AlHasala.apk_(v2.21)-D9A441?style=for-the-badge" alt="تنزيل"></a>
+<a href="https://github.com/MgLevi-apps/al-hasala/releases/download/v2.22/AlHasala.apk"><img src="https://img.shields.io/badge/⬇️_تنزيل_AlHasala.apk_(v2.22)-D9A441?style=for-the-badge" alt="تنزيل"></a>
 </p>
 
 ## 📱 صور من التطبيق
@@ -53,7 +53,7 @@
 
 ## 📥 التثبيت
 
-1. نزّل [AlHasala.apk](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.21/AlHasala.apk)
+1. نزّل [AlHasala.apk](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.22/AlHasala.apk)
 2. اسمح بالتثبيت من مصدر غير معروف لو طلب
 3. فعّل «قراءة الإشعارات» من «المزيد» عشان التسجيل التلقائي يشتغل
 
@@ -63,6 +63,6 @@
 
 ---
 
-<p align="center"><b>تطوير: MG</b> · الحَصَّالة v2.21</p>
+<p align="center"><b>تطوير: MG</b> · الحَصَّالة v2.22</p>
 
 </div>
