@@ -9,12 +9,12 @@
 
 <p align="center">
 <img src="https://img.shields.io/github/downloads/MgLevi-apps/al-hasala/total?style=for-the-badge&color=0F766E&label=downloads&cacheSeconds=300" alt="التحميلات">
-<img src="https://img.shields.io/github/v/release/MgLevi-apps/al-hasala?style=for-the-badge&color=0B2A4A&label=latest&cacheSeconds=60" alt="أحدث إصدار">
+<img src="https://img.shields.io/github/v/release/MgLevi-apps/al-hasala?style=for-the-badge&color=0B2A4A&label=latest&cacheSeconds=300" alt="أحدث إصدار">
 <img src="https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge" alt="أندرويد">
 </p>
 
 <p align="center">
-<a href="https://github.com/MgLevi-apps/al-hasala/releases/download/v2.40/AlHasala.apk"><img src="https://img.shields.io/badge/⬇️_تنزيل_AlHasala.apk_(v2.40)-D9A441?style=for-the-badge" alt="تنزيل"></a>
+<a href="https://github.com/MgLevi-apps/al-hasala/releases/download/v2.41/AlHasala.apk"><img src="https://img.shields.io/badge/⬇️_تنزيل_AlHasala.apk_(v2.41)-D9A441?style=for-the-badge" alt="تنزيل"></a>
 </p>
 
 ## 📱 صور من التطبيق
@@ -53,7 +53,7 @@
 
 ## 📥 التثبيت
 
-1. نزّل [AlHasala.apk](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.40/AlHasala.apk)
+1. نزّل [AlHasala.apk](https://github.com/MgLevi-apps/al-hasala/releases/download/v2.41/AlHasala.apk)
 2. اسمح بالتثبيت من مصدر غير معروف لو طلب
 3. فعّل «قراءة الإشعارات» من «المزيد» عشان التسجيل التلقائي يشتغل
 
@@ -63,6 +63,6 @@
 
 ---
 
-<p align="center"><b>تطوير: MG</b> · الحَصَّالة v2.40</p>
+<p align="center"><b>تطوير: MG</b> · الحَصَّالة v2.41</p>
 
 </div>
