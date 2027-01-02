@@ -9,7 +9,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/github/downloads/MgLevi-apps/al-hasala/total?style=for-the-badge&color=0F766E&label=downloads&cacheSeconds=300" alt="التحميلات">
-<img src="https://img.shields.io/github/v/release/MgLevi-apps/al-hasala?style=for-the-badge&color=0B2A4A&label=latest&cacheSeconds=300" alt="أحدث إصدار">
+<img src="https://img.shields.io/github/v/release/MgLevi-apps/al-hasala?style=for-the-badge&color=0B2A4A&label=latest&cacheSeconds=60" alt="أحدث إصدار">
 <img src="https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge" alt="أندرويد">
 </p>
 
